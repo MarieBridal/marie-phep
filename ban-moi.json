@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.77.0 · bridge 111",
+  "_DANGTHU": "da phat hanh: panel 3.78.0 · bridge 111",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.77.0",
+    "version": "3.78.0",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.77: lệnh gửi ChatGPT đúng như gõ — không tự chèn câu «Giữ nguyên khuôn mặt…» nữa (công tắc Cố định nhân vật mặc định TẮT, bật lại thì panel nhớ). Kèm: bỏ model ảnh Google đã ngừng chạy, vẽ lại ảnh mẫu 5 kiểu tóc mái cho đúng.",
+    "note": "Panel 3.78: thêm «Đóng logo hàng loạt» ở tab Lab — cả thư mục, tự chọn góc trống né người, tự xoá nền trắng logo JPG, lưu ra Marie-Logo; kho tóc thêm 32 kiểu (79 kiểu, đủ ảnh mẫu rê chuột); cắt ảnh lớn ghi được cỡ vào tên file; Convert JPG chất lượng cao nhất.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "index.html",
