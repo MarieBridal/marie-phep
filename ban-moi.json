@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.82.0 · bridge 115",
+  "_DANGTHU": "da phat hanh: panel 3.83.0 · bridge 116",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.82.0",
+    "version": "3.83.0",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.82: khoanh chỗ thứ hai không còn làm mất chỗ thứ nhất — Răng trắng, Mắt sáng, Làm da, Quần áo, Vest, Váy, Là phẳng, Nút của tôi giữ mỗi chỗ một lớp; khoanh lại đúng chỗ cũ thì thay kết quả cũ, không bị làm chồng hai lần. «Làm da» (khoanh, tự dò và chạy cả thư mục) nay chừa nguyên lông mày, mắt, môi — mặt nhỏ trong ảnh toàn thân hết bị nhoè mắt, môi ngả xám; muốn làm riêng môi thì khoanh sát môi. Phần chừa cần Bridge 114. Răng trắng và Mắt sáng ra lớp chỉ phủ vùng khoanh.",
+    "note": "Panel 3.83: «Làm da» nay làm đều màu da mặt — bớt chỗ ửng đỏ, chỗ ngả vàng. Tab Retouch có hàng «Đều màu da»: Tắt, Nhẹ (mặc định, còn giữ má hồng trang điểm), Vừa, Mạnh — dùng cho khoanh, tự dò, Nút của tôi và chạy cả thư mục. Màu da riêng của từng người, bóng sáng tối, lông mày, mắt, môi giữ nguyên; tay chân không đổi màu. Ảnh đen trắng và ảnh đèn màu tự bỏ qua. Chọn Tắt thì chỉ làm mịn như bản trước. Cần Bridge 116.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "index.html",
@@ -20,20 +20,20 @@
       "manifest.json"
     ],
     "sha": {
-      "index.html": "5bd6bf17b8425de5d39b1dc92967ef109d0a8738",
-      "main.js": "1d313fbfd4d0400c4d853968310f23b41cc60c58",
+      "index.html": "78154055487e941ac74038a8eb91c72764644687",
+      "main.js": "aa868959e808af30da86b4560e84162c52c3fdcf",
       "album.js": "88a2ec2f89edf22dcce0fcc03ac890277eb32b6c",
-      "retouch.js": "f2a0f0c47359e7b8e82df02b6d9b53f6d7ac0c6f",
-      "ui.js": "8fae5b21e10b47b06f8e72f8efa5b8b36222d175",
+      "retouch.js": "4e38bbd9c9de1f7705bff79f23119a7df68659e3",
+      "ui.js": "3b3cd75863b0006a4c453c8fc842e0e80bc88486",
       "lab.js": "87ee9778de7a5c2ecc76c286b7527ea10c79b188",
       "mau-nut.json": "6bea704ac7ce2e47fed58c188a7ca0733a56a7a3",
-      "manifest.json": "a7679177e3c5cd31345fc6eb25fb3c5208b62fe6"
+      "manifest.json": "d80338bac2c9d96f586efafbca2c5600d50cdc2b"
     }
   },
   "bridgeBase": "marie-bridge/",
   "bridge": {
-    "version": 115,
-    "note": "Bridge 115: cập nhật an toàn hơn. Nếu bấm Cập nhật đúng lúc bản mới đang được đưa lên, máy tự dừng trước khi chép, bản đang dùng vẫn chạy bình thường và báo thử lại sau khoảng 5 phút; tự cập nhật lúc rảnh thì hoãn 10 phút rồi thử lại. Các chức năng khác không đổi.",
+    "version": 116,
+    "note": "Bridge 116: gửi thêm đường viền từng khuôn mặt để «Đều màu da» của panel 3.83 không lấy nhầm màu người bên cạnh (chú rể hôn má cô dâu, hai người áp má). Chạy trên máy, không gửi ảnh đi đâu, không tốn lượt AI.",
     "_LUUY_FILES": "⚠️ THEM FILE MOI CHO BRIDGE THI PHAI THEM VAO DAY — ke ca file KHONG PHAI .js. Nut 'Cap nhat' CHI TAI DUNG nhung file liet ke o day roi chep de. Thieu 1 file ma server.js co require('./file-do.js') = may nhan vien cap nhat xong Bridge CHET HAN (Cannot find module), va vi /update nam TRONG bridge da chet nen KHONG the day ban va xuong nua — phai den tan may cai tay. Chay 'node update/phat-hanh.cjs' se tu soat va chan neu thieu. ⚠️ Bo soat TU DONG chi lan theo require() cua file .js — file .ps1/.bat/.vbs NO KHONG BIET, phai tu nho. Da dinh that 09-08-2026: va xong marie-tray.ps1 moi nhan ra no khong he co trong danh sach, tuc ban va se khong bao gio toi tay nhan vien.",
     "files": [
       "server.js",
@@ -62,7 +62,7 @@
       "report.js"
     ],
     "sha": {
-      "server.js": "52391406069ea019cf359960c6ac5e645a8af045",
+      "server.js": "8a9f4307c9d7bec16bc2687c63fefd5581b22405",
       "marie-tray.ps1": "99b79e84f115b1fec0ec0e049961b849c3c395b1",
       "test.html": "3c53964baf2c37eb4db4210c1c455725ca5083b3",
       "update.js": "950bd5cadd2c944c6f5ec309f17c2316f9fa3bfb",
@@ -77,7 +77,7 @@
       "tailink.js": "d9b4a9402b72675d6336e9ae780e41dfcdfe966a",
       "segment.js": "979ff3dcd766c3002d46186b319d86af82dae694",
       "ben2.js": "91ace1174246b41e63d29678e9071abd1bf8bec1",
-      "seg/seg.html": "fa617fd866ae7219d8dfa5fda808f84dee41abda",
+      "seg/seg.html": "50f9495f7039097e96c5e1213f9092852d274db3",
       "seg/pose_landmarker_full.task": "ab13de695111ad04968f63a753f1c751b204d411",
       "seg/face_landmarker.task": "c50c845d113e02ac6e3627b8121db7fb9a35bb4b",
       "dangkypanel.js": "6fa71308a71b25b560270bdaf3f8e18789ff1959",
