@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.81.0 · bridge 113",
+  "_DANGTHU": "da phat hanh: panel 3.82.0 · bridge 114",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.81.0",
+    "version": "3.82.0",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.81: gõ gì trong ô lệnh thì AI nhận đúng y như vậy, không thêm bớt chữ nào; dán lệnh dài không còn bị cắt nửa câu, lệnh nhiều dòng bấm Enter không tự chạy; lệnh còn chỗ chưa điền như [màu] thì nhắc trước khi gửi. Khoanh vùng: bản gửi AI có viền đỏ quanh chỗ khoanh nên sửa đúng chỗ (kết quả không có viền). Lệnh kèm ảnh mẫu không còn sửa nhầm tấm mẫu. Ra lớp nhanh hơn khoảng 10 giây với ảnh lớn. Gen Free gọn lại: ô lệnh lên đầu, một nút chạy, các công tắc nằm trong «Tuỳ chọn»; «Đồng bộ theo mẫu» nay mặc định TẮT, cần thì bật. Thêm thẻ «Phông trơn» và 7 nút sửa vặt.",
+    "note": "Panel 3.82: khoanh chỗ thứ hai không còn làm mất chỗ thứ nhất — Răng trắng, Mắt sáng, Làm da, Quần áo, Vest, Váy, Là phẳng, Nút của tôi giữ mỗi chỗ một lớp; khoanh lại đúng chỗ cũ thì thay kết quả cũ, không bị làm chồng hai lần. «Làm da» (khoanh, tự dò và chạy cả thư mục) nay chừa nguyên lông mày, mắt, môi — mặt nhỏ trong ảnh toàn thân hết bị nhoè mắt, môi ngả xám; muốn làm riêng môi thì khoanh sát môi. Phần chừa cần Bridge 114. Răng trắng và Mắt sáng ra lớp chỉ phủ vùng khoanh.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "index.html",
@@ -22,8 +22,8 @@
   },
   "bridgeBase": "marie-bridge/",
   "bridge": {
-    "version": 113,
-    "note": "Bridge 113: gửi nguyên văn câu lệnh cho cả 4 AI, với ChatGPT thì tự soi lại đúng từng chữ, đúng số ảnh. Mở sẵn trang ChatGPT và bộ tách người nên chạy nhanh hơn. ChatGPT hỏi lại thì báo đúng câu hỏi sau khoảng 16 giây (trước kẹt tới 9 phút). Tạm hết lượt thì báo bao lâu chạy lại được, và không còn làm hỏng nick Gemini, Meta, Grok.",
+    "version": 114,
+    "note": "Bridge 114: tìm lông mày, mắt, môi của từng khuôn mặt (cả mặt nhỏ, mặt nghiêng, hai người áp má) để «Làm da» của panel 3.82 chừa ra. Chạy trên máy, không gửi ảnh đi đâu, không tốn lượt AI. Lần này tải kèm file mô hình 3,8 MB nên cập nhật lâu hơn một chút.",
     "_LUUY_FILES": "⚠️ THEM FILE MOI CHO BRIDGE THI PHAI THEM VAO DAY — ke ca file KHONG PHAI .js. Nut 'Cap nhat' CHI TAI DUNG nhung file liet ke o day roi chep de. Thieu 1 file ma server.js co require('./file-do.js') = may nhan vien cap nhat xong Bridge CHET HAN (Cannot find module), va vi /update nam TRONG bridge da chet nen KHONG the day ban va xuong nua — phai den tan may cai tay. Chay 'node update/phat-hanh.cjs' se tu soat va chan neu thieu. ⚠️ Bo soat TU DONG chi lan theo require() cua file .js — file .ps1/.bat/.vbs NO KHONG BIET, phai tu nho. Da dinh that 09-08-2026: va xong marie-tray.ps1 moi nhan ra no khong he co trong danh sach, tuc ban va se khong bao gio toi tay nhan vien.",
     "files": [
       "server.js",
@@ -43,6 +43,7 @@
       "ben2.js",
       "seg/seg.html",
       "seg/pose_landmarker_full.task",
+      "seg/face_landmarker.task",
       "dangkypanel.js",
       "khoprompt.js",
       "thongke.js",
