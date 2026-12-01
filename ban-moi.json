@@ -2,7 +2,7 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.84.0 · bridge 116",
+  "_DANGTHU": "da phat hanh: panel 3.84.0 · bridge 117",
   "panelBase": "MarieUXP/",
   "panel": {
     "version": "3.84.0",
@@ -32,8 +32,8 @@
   },
   "bridgeBase": "marie-bridge/",
   "bridge": {
-    "version": 116,
-    "note": "Bridge 116: gửi thêm đường viền từng khuôn mặt để «Đều màu da» của panel 3.83 không lấy nhầm màu người bên cạnh (chú rể hôn má cô dâu, hai người áp má). Chạy trên máy, không gửi ảnh đi đâu, không tốn lượt AI.",
+    "version": 117,
+    "note": "Bridge 117: ảnh ChatGPT vẽ về giữ nguyên chất lượng. Trước đây Bridge nén ảnh thành JPEG rồi mới phóng nét nên màu ở viền bị nhoè (lá xanh bạc màu, nhánh hoa dính mảng, nếp tay mờ); nay giữ từng điểm ảnh và hồ sơ màu. Không phải làm gì thêm, thời gian gần như không đổi.",
     "_LUUY_FILES": "⚠️ THEM FILE MOI CHO BRIDGE THI PHAI THEM VAO DAY — ke ca file KHONG PHAI .js. Nut 'Cap nhat' CHI TAI DUNG nhung file liet ke o day roi chep de. Thieu 1 file ma server.js co require('./file-do.js') = may nhan vien cap nhat xong Bridge CHET HAN (Cannot find module), va vi /update nam TRONG bridge da chet nen KHONG the day ban va xuong nua — phai den tan may cai tay. Chay 'node update/phat-hanh.cjs' se tu soat va chan neu thieu. ⚠️ Bo soat TU DONG chi lan theo require() cua file .js — file .ps1/.bat/.vbs NO KHONG BIET, phai tu nho. Da dinh that 09-08-2026: va xong marie-tray.ps1 moi nhan ra no khong he co trong danh sach, tuc ban va se khong bao gio toi tay nhan vien.",
     "files": [
       "server.js",
@@ -62,18 +62,18 @@
       "report.js"
     ],
     "sha": {
-      "server.js": "8a9f4307c9d7bec16bc2687c63fefd5581b22405",
+      "server.js": "89702631890d07f4180331116a459c099dae878d",
       "marie-tray.ps1": "99b79e84f115b1fec0ec0e049961b849c3c395b1",
       "test.html": "3c53964baf2c37eb4db4210c1c455725ca5083b3",
       "update.js": "950bd5cadd2c944c6f5ec309f17c2316f9fa3bfb",
-      "chatgpt.js": "101666369cb9e6c7470d5e102c9e6cd09689d626",
+      "chatgpt.js": "4a764351fc6ba686ebe714dd10bb39d988a1bede",
       "gemini.js": "e750509ed6355d5b10ae72d19de1a349e97fecf5",
       "muse.js": "f4d44cd38cab27e02bbde1217a34df17d3f36b2c",
       "grok.js": "68a618daa9e97b3c9e6bade6af826c9d8222e854",
       "websubmit.js": "bab65c124626c12f4b62f42ee3b1ebd1e26539e3",
       "giayphep.js": "dae4951f40bd87e98bdd2895b5e1cabafe777f71",
       "kiemtra.js": "97671d705f74affc5e19a7dd47362b662f1b071a",
-      "upscale.js": "c8c7d93327704be26099e508c556667dee8b42bd",
+      "upscale.js": "26126cd109b69ed9d632007bc9851d5d7e7a8135",
       "tailink.js": "d9b4a9402b72675d6336e9ae780e41dfcdfe966a",
       "segment.js": "979ff3dcd766c3002d46186b319d86af82dae694",
       "ben2.js": "91ace1174246b41e63d29678e9071abd1bf8bec1",
