@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.83.0 · bridge 116",
+  "_DANGTHU": "da phat hanh: panel 3.84.0 · bridge 116",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.83.0",
+    "version": "3.84.0",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.83: «Làm da» nay làm đều màu da mặt — bớt chỗ ửng đỏ, chỗ ngả vàng. Tab Retouch có hàng «Đều màu da»: Tắt, Nhẹ (mặc định, còn giữ má hồng trang điểm), Vừa, Mạnh — dùng cho khoanh, tự dò, Nút của tôi và chạy cả thư mục. Màu da riêng của từng người, bóng sáng tối, lông mày, mắt, môi giữ nguyên; tay chân không đổi màu. Ảnh đen trắng và ảnh đèn màu tự bỏ qua. Chọn Tắt thì chỉ làm mịn như bản trước. Cần Bridge 116.",
+    "note": "Panel 3.84: «Làm da» nay chừa nguyên lông mày, mắt, môi cả khi mặt nhìn nghiêng hẳn, hôn má, hôn môi, nhắm mắt (trước bị mờ lông mày và mi); râu, ria, gọng kính cũng giữ nét, mụn và nốt ruồi vẫn xoá như cũ. Hết lỗi một mặt nghiêng bị nhận thành hai mặt rồi chừa nhầm giữa má. «Đều màu da» làm được cả mặt nghiêng, hai người hôn nhau không kéo màu sang nhau. Khoanh sát môi, mắt hay lông mày thì chỉ làm mịn đúng chỗ đó. Ảnh không có mặt nghiêng giữ y như bản trước.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "index.html",
@@ -23,11 +23,11 @@
       "index.html": "78154055487e941ac74038a8eb91c72764644687",
       "main.js": "aa868959e808af30da86b4560e84162c52c3fdcf",
       "album.js": "88a2ec2f89edf22dcce0fcc03ac890277eb32b6c",
-      "retouch.js": "4e38bbd9c9de1f7705bff79f23119a7df68659e3",
-      "ui.js": "3b3cd75863b0006a4c453c8fc842e0e80bc88486",
+      "retouch.js": "4745f92ed93dffd24a354e5766a3fcb75a8bb5e9",
+      "ui.js": "da0bfcd70bfb4f7631c2b557fbc59ac8508ae49f",
       "lab.js": "87ee9778de7a5c2ecc76c286b7527ea10c79b188",
       "mau-nut.json": "6bea704ac7ce2e47fed58c188a7ca0733a56a7a3",
-      "manifest.json": "d80338bac2c9d96f586efafbca2c5600d50cdc2b"
+      "manifest.json": "10e80897430d5d46fc460df326bffebe7ab57502"
     }
   },
   "bridgeBase": "marie-bridge/",
