@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.84.0 · bridge 117",
+  "_DANGTHU": "da phat hanh: panel 3.85.0 · bridge 118",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.84.0",
+    "version": "3.85.0",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.84: «Làm da» nay chừa nguyên lông mày, mắt, môi cả khi mặt nhìn nghiêng hẳn, hôn má, hôn môi, nhắm mắt (trước bị mờ lông mày và mi); râu, ria, gọng kính cũng giữ nét, mụn và nốt ruồi vẫn xoá như cũ. Hết lỗi một mặt nghiêng bị nhận thành hai mặt rồi chừa nhầm giữa má. «Đều màu da» làm được cả mặt nghiêng, hai người hôn nhau không kéo màu sang nhau. Khoanh sát môi, mắt hay lông mày thì chỉ làm mịn đúng chỗ đó. Ảnh không có mặt nghiêng giữ y như bản trước.",
+    "note": "Panel 3.85: «Chép màu theo mẫu» làm lại — mẫu khác cảnh không còn chép màu cảnh lên ảnh (phông đỏ không làm vest ngả hồng, cỏ không làm quần ngả xanh); ảnh AI lệch màu so với ảnh gốc thì lấy lại đúng màu từng chỗ. Mặc định «Khớp sáng» Trọn, bỏ lớp Hạt. «Lấy ảnh đang mở» nay THAY mẫu cũ, muốn trộn thì bấm «＋ Thêm ảnh đang mở làm mẫu nữa». Hết lỗi mở thẻ GEN API làm Gen Free / Phóng nét AI chạy sang API.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "index.html",
@@ -17,23 +17,25 @@
       "ui.js",
       "lab.js",
       "mau-nut.json",
+      "chep-mau.json",
       "manifest.json"
     ],
     "sha": {
-      "index.html": "78154055487e941ac74038a8eb91c72764644687",
-      "main.js": "aa868959e808af30da86b4560e84162c52c3fdcf",
+      "index.html": "da534fa3e2749cfef929387ea22dc6315aca958d",
+      "main.js": "69fb3711dfeea140f0bde3250fd5a2dae037f557",
       "album.js": "88a2ec2f89edf22dcce0fcc03ac890277eb32b6c",
-      "retouch.js": "4745f92ed93dffd24a354e5766a3fcb75a8bb5e9",
-      "ui.js": "da0bfcd70bfb4f7631c2b557fbc59ac8508ae49f",
+      "retouch.js": "5e4b041c68387b861881036f195640e38c3dc505",
+      "ui.js": "ae9aac6c056f2572c628bdd03d220a69ae837051",
       "lab.js": "87ee9778de7a5c2ecc76c286b7527ea10c79b188",
       "mau-nut.json": "6bea704ac7ce2e47fed58c188a7ca0733a56a7a3",
-      "manifest.json": "10e80897430d5d46fc460df326bffebe7ab57502"
+      "chep-mau.json": "83351eeecc4c57913effc5da1a0d2578954a5e5c",
+      "manifest.json": "19271ab28c3b9fa56fa9755beb8954957bf62ea4"
     }
   },
   "bridgeBase": "marie-bridge/",
   "bridge": {
-    "version": 117,
-    "note": "Bridge 117: ảnh ChatGPT vẽ về giữ nguyên chất lượng. Trước đây Bridge nén ảnh thành JPEG rồi mới phóng nét nên màu ở viền bị nhoè (lá xanh bạc màu, nhánh hoa dính mảng, nếp tay mờ); nay giữ từng điểm ảnh và hồ sơ màu. Không phải làm gì thêm, thời gian gần như không đổi.",
+    "version": 118,
+    "note": "Bridge 118: vào thẻ Gen Free (hoặc bấm vào ô lệnh) là Bridge mở sẵn một chat ChatGPT trống, ảnh đầu tiên sau lúc nghỉ tay đỡ chờ 2–3 giây; không gửi gì trước khi bấm chạy. Hết lỗi cửa sổ Photoshop đang phóng to bị thu nhỏ lại mỗi lần Bridge mở Chrome.",
     "_LUUY_FILES": "⚠️ THEM FILE MOI CHO BRIDGE THI PHAI THEM VAO DAY — ke ca file KHONG PHAI .js. Nut 'Cap nhat' CHI TAI DUNG nhung file liet ke o day roi chep de. Thieu 1 file ma server.js co require('./file-do.js') = may nhan vien cap nhat xong Bridge CHET HAN (Cannot find module), va vi /update nam TRONG bridge da chet nen KHONG the day ban va xuong nua — phai den tan may cai tay. Chay 'node update/phat-hanh.cjs' se tu soat va chan neu thieu. ⚠️ Bo soat TU DONG chi lan theo require() cua file .js — file .ps1/.bat/.vbs NO KHONG BIET, phai tu nho. Da dinh that 09-08-2026: va xong marie-tray.ps1 moi nhan ra no khong he co trong danh sach, tuc ban va se khong bao gio toi tay nhan vien.",
     "files": [
       "server.js",
@@ -62,11 +64,11 @@
       "report.js"
     ],
     "sha": {
-      "server.js": "89702631890d07f4180331116a459c099dae878d",
+      "server.js": "54198b390879587830291215cb1151360559c8d3",
       "marie-tray.ps1": "99b79e84f115b1fec0ec0e049961b849c3c395b1",
       "test.html": "3c53964baf2c37eb4db4210c1c455725ca5083b3",
       "update.js": "950bd5cadd2c944c6f5ec309f17c2316f9fa3bfb",
-      "chatgpt.js": "4a764351fc6ba686ebe714dd10bb39d988a1bede",
+      "chatgpt.js": "835b4b5b83b598b7bcf9f7223514c6fae2327663",
       "gemini.js": "e750509ed6355d5b10ae72d19de1a349e97fecf5",
       "muse.js": "f4d44cd38cab27e02bbde1217a34df17d3f36b2c",
       "grok.js": "68a618daa9e97b3c9e6bade6af826c9d8222e854",
