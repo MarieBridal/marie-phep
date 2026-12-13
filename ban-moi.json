@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.85.0 · bridge 118",
+  "_DANGTHU": "da phat hanh: panel 3.86.0 · bridge 118",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.85.0",
+    "version": "3.86.0",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.85: «Chép màu theo mẫu» làm lại — mẫu khác cảnh không còn chép màu cảnh lên ảnh (phông đỏ không làm vest ngả hồng, cỏ không làm quần ngả xanh); ảnh AI lệch màu so với ảnh gốc thì lấy lại đúng màu từng chỗ. Mặc định «Khớp sáng» Trọn, bỏ lớp Hạt. «Lấy ảnh đang mở» nay THAY mẫu cũ, muốn trộn thì bấm «＋ Thêm ảnh đang mở làm mẫu nữa». Hết lỗi mở thẻ GEN API làm Gen Free / Phóng nét AI chạy sang API.",
+    "note": "Panel 3.86: thẻ «Chép màu theo mẫu» có thêm hàng «Đều màu da» (Tắt · Nhẹ · Vừa · Mạnh) — chép màu xong làm luôn đều màu da mặt, hết chỗ ửng đỏ, chỗ ngả vàng (giống ô «Đồng đều màu da» của Fake tone), chừa lông mày, mắt, môi, không làm mịn da. Chạy cả thư mục cũng có. Mặc định Tắt nên ai không bật thì vẫn y như cũ. Lưu ý: mức Vừa làm nhạt cả má hồng trang điểm, muốn giữ thì chọn Nhẹ.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "index.html",
@@ -21,15 +21,15 @@
       "manifest.json"
     ],
     "sha": {
-      "index.html": "da534fa3e2749cfef929387ea22dc6315aca958d",
-      "main.js": "69fb3711dfeea140f0bde3250fd5a2dae037f557",
+      "index.html": "5d0a93490bad00f71992cea92c50c4ec05ea6f33",
+      "main.js": "eb0b3f05494a5e303943894e3d62de8948574280",
       "album.js": "88a2ec2f89edf22dcce0fcc03ac890277eb32b6c",
-      "retouch.js": "5e4b041c68387b861881036f195640e38c3dc505",
-      "ui.js": "ae9aac6c056f2572c628bdd03d220a69ae837051",
+      "retouch.js": "a2889d0641a5ea01364e20331cd60c3baee745eb",
+      "ui.js": "6025e85b3019ed27b392d49e6b0ef9152e4a03b8",
       "lab.js": "87ee9778de7a5c2ecc76c286b7527ea10c79b188",
       "mau-nut.json": "6bea704ac7ce2e47fed58c188a7ca0733a56a7a3",
       "chep-mau.json": "83351eeecc4c57913effc5da1a0d2578954a5e5c",
-      "manifest.json": "19271ab28c3b9fa56fa9755beb8954957bf62ea4"
+      "manifest.json": "8200e17829a724f1a1bbba043aa67a86f0db7bc2"
     }
   },
   "bridgeBase": "marie-bridge/",
