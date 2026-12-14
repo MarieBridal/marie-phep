@@ -2,7 +2,7 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.87.0 · bridge 119",
+  "_DANGTHU": "da phat hanh: panel 3.87.0 · bridge 120",
   "panelBase": "MarieUXP/",
   "panel": {
     "version": "3.87.0",
@@ -34,8 +34,8 @@
   },
   "bridgeBase": "marie-bridge/",
   "bridge": {
-    "version": 119,
-    "note": "Bridge 119: trước giờ Windows tự cho Bridge chạy chậm vì nó chạy ngầm — nay Bridge chạy hết tốc. Đo trên máy chủ, cùng ảnh, ảnh ra y hệt: phóng nét có lúc mất 9–17 giây nay khoảng 2,5 giây; tìm mặt + tách người 6,8 còn 1,2 giây. Hết cảnh Bridge khựng vài giây mỗi lần tách nền. Chrome chạy ngầm cho việc nhẹ tự tắt sau 90 giây không dùng để trả bộ nhớ.",
+    "version": 120,
+    "note": "Bridge 120: ảnh đính vào ChatGPT hết bị bỏ lần đầu — trước đây trang ChatGPT vừa mở hay lặng lẽ bỏ ảnh, phải đẩy lại mất thêm 1–2 giây; nay Bridge chờ đúng lúc ChatGPT sẵn sàng rồi mới đính. Cửa sổ ChatGPT cũng chạy hết tốc kể cả khi nằm sau Photoshop. Đo trên máy chủ: từ lúc bấm đến lúc gửi lệnh cho ChatGPT 4,6 còn 3,4 giây. Không đổi nút nào, panel giữ nguyên.",
     "_LUUY_FILES": "⚠️ THEM FILE MOI CHO BRIDGE THI PHAI THEM VAO DAY — ke ca file KHONG PHAI .js. Nut 'Cap nhat' CHI TAI DUNG nhung file liet ke o day roi chep de. Thieu 1 file ma server.js co require('./file-do.js') = may nhan vien cap nhat xong Bridge CHET HAN (Cannot find module), va vi /update nam TRONG bridge da chet nen KHONG the day ban va xuong nua — phai den tan may cai tay. Chay 'node update/phat-hanh.cjs' se tu soat va chan neu thieu. ⚠️ Bo soat TU DONG chi lan theo require() cua file .js — file .ps1/.bat/.vbs NO KHONG BIET, phai tu nho. Da dinh that 09-08-2026: va xong marie-tray.ps1 moi nhan ra no khong he co trong danh sach, tuc ban va se khong bao gio toi tay nhan vien.",
     "files": [
       "server.js",
@@ -65,11 +65,11 @@
       "report.js"
     ],
     "sha": {
-      "server.js": "87ca33faec9e67b396d971253aa256fb41e8dec8",
+      "server.js": "c6f4ccdb6aa58ec02bdd2a038ca3bacdee785674",
       "marie-tray.ps1": "99b79e84f115b1fec0ec0e049961b849c3c395b1",
       "test.html": "3c53964baf2c37eb4db4210c1c455725ca5083b3",
       "update.js": "950bd5cadd2c944c6f5ec309f17c2316f9fa3bfb",
-      "chatgpt.js": "835b4b5b83b598b7bcf9f7223514c6fae2327663",
+      "chatgpt.js": "3a7db74587354b66e26360d2570b81bb2eaac781",
       "gemini.js": "e750509ed6355d5b10ae72d19de1a349e97fecf5",
       "muse.js": "f4d44cd38cab27e02bbde1217a34df17d3f36b2c",
       "grok.js": "68a618daa9e97b3c9e6bade6af826c9d8222e854",
@@ -80,7 +80,7 @@
       "tailink.js": "d9b4a9402b72675d6336e9ae780e41dfcdfe966a",
       "segment.js": "8c40dea572983c01daba16cbfa2156c7696f2511",
       "ben2.js": "c835bb6ae1d223bb97eb52879650bb04f4e42b3e",
-      "qos.js": "8d46c41b9d971f0b7817976db8de85874b791e0b",
+      "qos.js": "33d8812af49eb39c19c3b8789f05e90f4456714f",
       "seg/seg.html": "dd04ee4b0a91e2f4a882187f76a65f96bfd5ce33",
       "seg/pose_landmarker_full.task": "ab13de695111ad04968f63a753f1c751b204d411",
       "seg/face_landmarker.task": "c50c845d113e02ac6e3627b8121db7fb9a35bb4b",
