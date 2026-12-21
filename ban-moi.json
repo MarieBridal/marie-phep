@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.88.0 · bridge 122",
+  "_DANGTHU": "da phat hanh: panel 3.89.0 · bridge 122",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.88.0",
+    "version": "3.89.0",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.88: bấm vào ô lệnh hoặc chọn lệnh có sẵn là ảnh được đính sẵn vào ChatGPT (chưa gửi gì) — bấm Chạy là ChatGPT vẽ ngay, khỏi chờ tải ảnh. Gõ lệnh vài giây rồi bấm Chạy: nhanh hơn khoảng 3 giây mỗi ảnh; chọn lệnh rồi bấm Chạy ngay thì như cũ (đo trên máy chủ, đi cùng Bridge 121). Sửa ảnh sau lúc đó thì tự đính lại ảnh mới, không bao giờ gửi nhầm ảnh cũ. Photoshop bớt khựng sau mỗi ảnh (lưu Lịch sử 0,8–1,6 còn khoảng 0,4 giây). Sửa lỗi: đang có vùng khoanh mà gạt «Cả ảnh» thì không còn tự lật về «Chỉ vùng chọn».",
+    "note": "Panel 3.89: Chạy loạt — một lệnh cho mọi ảnh đang mở (mỗi ảnh ra 1 lớp) hoặc cả thư mục · Khoanh vùng nối tiếp — khoanh, bấm chạy, thấy «Đã nhận vùng N» là khoanh vùng khác bấm tiếp, mỗi vùng ra 1 lớp riêng, không phải chờ · ☆ Lưu lệnh — lưu câu đang gõ (dán từ chỗ khác cũng được) thành nút riêng, ✎ đổi tên / sửa nút · Lớp khoanh vùng có mặt nạ, mép hoà mềm · Làm da thêm hàng «Giữ vân da» (mặc định Tắt) · Ví Marie: nút «Ví ＋» trên cùng, nạp bằng mã QR, giá hiện trên nút · Hết nick ChatGPT thì hiện khung đỏ kèm nút «Đăng nhập lại» · Ảnh 16-bit hết lỗi khi sửa.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "index.html",
@@ -21,15 +21,15 @@
       "manifest.json"
     ],
     "sha": {
-      "index.html": "5d0a93490bad00f71992cea92c50c4ec05ea6f33",
-      "main.js": "bdffc1716018098741e9434fcbfa3d92de1261ff",
+      "index.html": "30d085aa6670955b30c9a49d5c051c2a81e45198",
+      "main.js": "99addb043afcaf8e8124443361cfe9098b99d0c0",
       "album.js": "88a2ec2f89edf22dcce0fcc03ac890277eb32b6c",
-      "retouch.js": "a2889d0641a5ea01364e20331cd60c3baee745eb",
-      "ui.js": "e6326317ccea058a9d199623cd2bf98313c0476a",
-      "lab.js": "87ee9778de7a5c2ecc76c286b7527ea10c79b188",
+      "retouch.js": "d7b2a3204b23eb308e985e2637e8939cd2aea3bf",
+      "ui.js": "fea140b0c4352034af28794f4819db4a204de781",
+      "lab.js": "2936b0d17a38eb7c0b84a3a5d92caae1a3e178d5",
       "mau-nut.json": "6bea704ac7ce2e47fed58c188a7ca0733a56a7a3",
       "chep-mau.json": "83351eeecc4c57913effc5da1a0d2578954a5e5c",
-      "manifest.json": "a35c675aa264b2fad89fc7bd098c55514ead6126"
+      "manifest.json": "c013ed9c5fd69c232ebda3bc00245ec1eff9876e"
     }
   },
   "bridgeBase": "marie-bridge/",
