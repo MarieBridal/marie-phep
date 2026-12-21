@@ -2,7 +2,7 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.88.0 · bridge 121",
+  "_DANGTHU": "da phat hanh: panel 3.88.0 · bridge 122",
   "panelBase": "MarieUXP/",
   "panel": {
     "version": "3.88.0",
@@ -34,8 +34,8 @@
   },
   "bridgeBase": "marie-bridge/",
   "bridge": {
-    "version": 121,
-    "note": "Bridge 121: nhận ảnh panel 3.88 đính sẵn lúc bạn bấm vào ô lệnh và đính trước vào ChatGPT (không gõ, không gửi gì) — tới lúc bấm Chạy, ChatGPT đã xử lý xong ảnh nên gửi lệnh ngay. Đo trên máy chủ: từ lúc bấm Chạy đến lúc gửi lệnh cho ChatGPT 3,4–3,9 còn 0,35 giây khi gõ lệnh. Bridge so từng ảnh: ảnh khác là đính lại, không dùng nhầm. Panel cũ chạy như 120.",
+    "version": 122,
+    "note": "Bridge 122: sửa lỗi Marie báo NHẦM «nick ChatGPT chưa đăng nhập» dù đã đăng nhập — nay hỏi thẳng ChatGPT xem nick đã đăng nhập chưa. Nếu vẫn lỗi, câu báo kèm lý do để quản lý xem được. Cửa sổ vừa mở để đăng nhập không còn tự đóng.",
     "_LUUY_FILES": "⚠️ THEM FILE MOI CHO BRIDGE THI PHAI THEM VAO DAY — ke ca file KHONG PHAI .js. Nut 'Cap nhat' CHI TAI DUNG nhung file liet ke o day roi chep de. Thieu 1 file ma server.js co require('./file-do.js') = may nhan vien cap nhat xong Bridge CHET HAN (Cannot find module), va vi /update nam TRONG bridge da chet nen KHONG the day ban va xuong nua — phai den tan may cai tay. Chay 'node update/phat-hanh.cjs' se tu soat va chan neu thieu. ⚠️ Bo soat TU DONG chi lan theo require() cua file .js — file .ps1/.bat/.vbs NO KHONG BIET, phai tu nho. Da dinh that 09-08-2026: va xong marie-tray.ps1 moi nhan ra no khong he co trong danh sach, tuc ban va se khong bao gio toi tay nhan vien.",
     "files": [
       "server.js",
@@ -65,11 +65,11 @@
       "report.js"
     ],
     "sha": {
-      "server.js": "428275c6ab817224548a8b3d5a9acd1a37f9de68",
+      "server.js": "77cc99a8860dcdb524edf5a9adcba219cf784059",
       "marie-tray.ps1": "99b79e84f115b1fec0ec0e049961b849c3c395b1",
       "test.html": "3c53964baf2c37eb4db4210c1c455725ca5083b3",
       "update.js": "950bd5cadd2c944c6f5ec309f17c2316f9fa3bfb",
-      "chatgpt.js": "a6e7cddfeb1b53e81944879f313fe674e6739603",
+      "chatgpt.js": "5bfdb9d38e25548ecfb02e51d93076539df23442",
       "gemini.js": "e750509ed6355d5b10ae72d19de1a349e97fecf5",
       "muse.js": "f4d44cd38cab27e02bbde1217a34df17d3f36b2c",
       "grok.js": "68a618daa9e97b3c9e6bade6af826c9d8222e854",
