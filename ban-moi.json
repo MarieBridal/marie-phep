@@ -2,15 +2,16 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.89.0 · bridge 122",
+  "_DANGTHU": "da phat hanh: panel 3.90.0 · bridge 123",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.89.0",
+    "version": "3.90.0",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.89: Chạy loạt — một lệnh cho mọi ảnh đang mở (mỗi ảnh ra 1 lớp) hoặc cả thư mục · Khoanh vùng nối tiếp — khoanh, bấm chạy, thấy «Đã nhận vùng N» là khoanh vùng khác bấm tiếp, mỗi vùng ra 1 lớp riêng, không phải chờ · ☆ Lưu lệnh — lưu câu đang gõ (dán từ chỗ khác cũng được) thành nút riêng, ✎ đổi tên / sửa nút · Lớp khoanh vùng có mặt nạ, mép hoà mềm · Làm da thêm hàng «Giữ vân da» (mặc định Tắt) · Ví Marie: nút «Ví ＋» trên cùng, nạp bằng mã QR, giá hiện trên nút · Hết nick ChatGPT thì hiện khung đỏ kèm nút «Đăng nhập lại» · Ảnh 16-bit hết lỗi khi sửa.",
+    "note": "Panel 3.90: Giao diện GỌN (mặc định) — mỗi thẻ chỉ hiện thứ hay dùng, phần còn lại bấm «Thêm ▾»; muốn như cũ: Cài đặt → Giao diện → Đầy đủ · Thanh trên cùng tự xuống dòng khi panel hẹp (hết mất nút Ví / Báo lỗi / Cài đặt) · «✎ Sắp xếp»: tự đổi tên, ẩn, đổi chỗ 13 ô lệnh nhanh, ★ chép lệnh vào Nút của tôi, ▲▼ xếp Nút của tôi · Marie đếm số lần dùng từng nút và lỗi để cải tiến — không lấy ảnh, không lấy chữ lệnh gõ tay, không chấm điểm từng người.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "index.html",
+      "dem-dung.js",
       "main.js",
       "album.js",
       "retouch.js",
@@ -21,21 +22,22 @@
       "manifest.json"
     ],
     "sha": {
-      "index.html": "30d085aa6670955b30c9a49d5c051c2a81e45198",
-      "main.js": "99addb043afcaf8e8124443361cfe9098b99d0c0",
-      "album.js": "88a2ec2f89edf22dcce0fcc03ac890277eb32b6c",
-      "retouch.js": "d7b2a3204b23eb308e985e2637e8939cd2aea3bf",
-      "ui.js": "fea140b0c4352034af28794f4819db4a204de781",
-      "lab.js": "2936b0d17a38eb7c0b84a3a5d92caae1a3e178d5",
+      "index.html": "6ea848bf3d3cb058ad08ffda1800f8782b177256",
+      "dem-dung.js": "56c968cbec1b19d658c5198958762228408ad3c0",
+      "main.js": "be8d9e5ea3d9d3d6eb01d50fc92cb3caea2a91d0",
+      "album.js": "24a6a3e3ff287be2dbd9f7b5ac09634976e89b69",
+      "retouch.js": "d473bff96f73f0879c379351216544340afd380e",
+      "ui.js": "5f4e68edc688b0938c22fbed44b7d56ac523131a",
+      "lab.js": "97242187e02e1f3e132234f640b25e106e54193f",
       "mau-nut.json": "6bea704ac7ce2e47fed58c188a7ca0733a56a7a3",
       "chep-mau.json": "83351eeecc4c57913effc5da1a0d2578954a5e5c",
-      "manifest.json": "c013ed9c5fd69c232ebda3bc00245ec1eff9876e"
+      "manifest.json": "3e4e92751d4714999096ad73684eaf0a6988e05a"
     }
   },
   "bridgeBase": "marie-bridge/",
   "bridge": {
-    "version": 122,
-    "note": "Bridge 122: sửa lỗi Marie báo NHẦM «nick ChatGPT chưa đăng nhập» dù đã đăng nhập — nay hỏi thẳng ChatGPT xem nick đã đăng nhập chưa. Nếu vẫn lỗi, câu báo kèm lý do để quản lý xem được. Cửa sổ vừa mở để đăng nhập không còn tự đóng.",
+    "version": 123,
+    "note": "Bridge 123: mặc định VẼ CÙNG LÚC 3 việc ChatGPT — khoanh 3 vùng bấm liền tay xong ~51 giây thay vì ~93 giây (máy yếu muốn ít hơn: Cài đặt → Vẽ cùng lúc) · đếm số lần dùng từng nút để cải tiến (không lấy ảnh, không lấy chữ lệnh gõ tay).",
     "_LUUY_FILES": "⚠️ THEM FILE MOI CHO BRIDGE THI PHAI THEM VAO DAY — ke ca file KHONG PHAI .js. Nut 'Cap nhat' CHI TAI DUNG nhung file liet ke o day roi chep de. Thieu 1 file ma server.js co require('./file-do.js') = may nhan vien cap nhat xong Bridge CHET HAN (Cannot find module), va vi /update nam TRONG bridge da chet nen KHONG the day ban va xuong nua — phai den tan may cai tay. Chay 'node update/phat-hanh.cjs' se tu soat va chan neu thieu. ⚠️ Bo soat TU DONG chi lan theo require() cua file .js — file .ps1/.bat/.vbs NO KHONG BIET, phai tu nho. Da dinh that 09-08-2026: va xong marie-tray.ps1 moi nhan ra no khong he co trong danh sach, tuc ban va se khong bao gio toi tay nhan vien.",
     "files": [
       "server.js",
@@ -65,7 +67,7 @@
       "report.js"
     ],
     "sha": {
-      "server.js": "77cc99a8860dcdb524edf5a9adcba219cf784059",
+      "server.js": "2cd634eb3b702c53c55a2e69665cd75d2e932ee7",
       "marie-tray.ps1": "99b79e84f115b1fec0ec0e049961b849c3c395b1",
       "test.html": "3c53964baf2c37eb4db4210c1c455725ca5083b3",
       "update.js": "950bd5cadd2c944c6f5ec309f17c2316f9fa3bfb",
@@ -86,7 +88,7 @@
       "seg/face_landmarker.task": "c50c845d113e02ac6e3627b8121db7fb9a35bb4b",
       "dangkypanel.js": "6fa71308a71b25b560270bdaf3f8e18789ff1959",
       "khoprompt.js": "e2e0b237bd509f0480d16f7426a970a341a42005",
-      "thongke.js": "5ab2c8f33bb7388352c769212f11b103968cf98d",
+      "thongke.js": "ad53b49acf4f99b60ab76d26f87458d32910435a",
       "psdlayers.js": "a04e29717e0c54a0033b7cadc19b892ed3dfa25b",
       "psdtemplates.js": "663bbf854a563895599ac4c832fbb5dd082a6941",
       "report.js": "acd77465213deb2a2f3278eb9fe1f2847afd1d96"
