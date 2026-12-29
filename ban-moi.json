@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.93.0 · bridge 125",
+  "_DANGTHU": "da phat hanh: panel 3.93.1 · bridge 125",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.93.0",
+    "version": "3.93.1",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.93: NÚT MỚI «Cân sáng, khử ám» (thẻ Màu): bấm một cái, vài giây sau ảnh ám đèn vàng, rạp đỏ, rạp xanh, đèn LED tím hay tối mặt được đưa về màu thật; phòng vừa đèn vàng vừa cửa sổ thì mỗi vùng cân theo đèn của vùng đó; hoàng hôn và trời biển xanh được giữ nguyên màu · «Chạy cả thư mục» nay chạy ở nền: máy chủ đo ảnh 24 MP khoảng 1,3 giây một tấm (trước là 16 tới 25 giây), Photoshop vẫn dùng bình thường, có báo còn bao lâu và nút Dừng · Kiểu chạy mới: «Chỉ cân màu» cho cả buổi phóng sự đều sáng, đều màu rồi mới lên bộ màu của bạn; «Ảnh đang mở» lấy tấm bạn vừa chỉnh làm chuẩn, cả thư mục ăn theo · «Sáng mặt»: mặt tối, mặt tái hay ám được bù riêng, phông giữ nguyên · «Thử 3 ảnh» xem trước rồi mới chạy hết, xong có nút «Mở thư mục kết quả» · «Dọn rác» tự vẽ lại nền ngay trên máy: sạch hơn, nhanh hơn, đỡ tốn lượt ChatGPT · «Da beauty» ở ảnh tối, hoàng hôn, nắng xiên: hết mặt trắng bệch hơn cổ, vai không còn mảng da lệch màu, giữ được nét nắng · Sửa lỗi ảnh 16-bit có hồ sơ màu lạ. Các mục mới cần Bridge 125: bấm Cập nhật cả hai.",
+    "note": "Panel 3.93.1: VÁ LỖI «Ghép in» và Album. Trước đây nếu đang mở một ảnh khác mà bấm «Ghép in» hoặc dàn Album thì Photoshop có thể vẽ nhầm lên ảnh đang mở rồi đóng ảnh đó, mất phần chưa lưu. Giờ máy luôn làm trên tờ mới riêng, không đụng ảnh các bạn đang mở.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "va-nen.js",
@@ -38,14 +38,14 @@
       "don-rac.js": "ef94a2c99bd10d22a4ebd18134cf4d1556a78da4",
       "index.html": "d5810e17c1d4759f1c20949608c46eb03d3f36bb",
       "dem-dung.js": "56c968cbec1b19d658c5198958762228408ad3c0",
-      "main.js": "d95d93f867aa982285b9c5289dfb21af2b51462f",
-      "album.js": "24a6a3e3ff287be2dbd9f7b5ac09634976e89b69",
+      "main.js": "baf0dc5fc107f3868b68d71ca4be1f8b97947f6b",
+      "album.js": "e5e45dec2d4d6928f750b03a6f82bacc7f4bd634",
       "retouch.js": "0b7b5b72df699ea47a2d53f966b5f32ca1803d7a",
       "ui.js": "21772625ef64e941a31a24bcdb003eb38c4c5b35",
-      "lab.js": "88de5bc9a98b3c6380d1a60c0612704aec094973",
+      "lab.js": "0d483ce2adb1a49960f83edb5fa3b73e35cc71e3",
       "mau-nut.json": "6bea704ac7ce2e47fed58c188a7ca0733a56a7a3",
       "chep-mau.json": "83351eeecc4c57913effc5da1a0d2578954a5e5c",
-      "manifest.json": "c5868367c45288e83e91da0f457df33521a67c87"
+      "manifest.json": "2ebfbbd7016c067c91845eb5b359d1eb48858940"
     }
   },
   "bridgeBase": "marie-bridge/",
