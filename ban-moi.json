@@ -2,12 +2,12 @@
   "_QUYTRINH": "⚠️ FILE NAY = DEN BAO CHO TOAN BO MAY NHAN VIEN. Tang so 'version' o day roi push = trong 30 phut MOI MAY hien thanh vang doi cap nhat. => CHI TANG SO SAU KHI CHU DA TEST TREN MAY CHU VA GAT DAU. Code cu push len GitHub thoai mai — nhan vien khong doc code, chi doc file nay.",
   "_CACHTEST": "Chep thang file vao %APPDATA%\\Adobe\\UXP\\Plugins\\External\\com.marie.bridal.uxp*\\ roi DONG PHOTOSHOP MO LAI. KHONG dung nut Cap nhat, KHONG tang so o day.",
   "_PHATHANH": "Chu gat dau roi thi chay:  node update/phat-hanh.cjs  (tu lay so tu MarieUXP/manifest.json + BRIDGE_VER trong server.js) roi git push.",
-  "_DANGTHU": "da phat hanh: panel 3.93.1 · bridge 125",
+  "_DANGTHU": "da phat hanh: panel 3.93.2 · bridge 125",
   "panelBase": "MarieUXP/",
   "panel": {
-    "version": "3.93.1",
+    "version": "3.93.2",
     "_LUUY_NOTE": "⚠️ SUA DONG note NAY BANG TAY MOI LAN PHAT HANH, VA PHAI VIET TIENG VIET CO DAU. phat-hanh.cjs KHONG tu doi no. Day la dong DUY NHAT bang giong cua chu hien len thanh vang tren may nhan vien. Chu bat loi that 08-08-2026: viet khong dau (\"Nut da chon gio NHIN RO\") -> chu che \"van con chu tieng viet thieu dau\". Chu thich TRONG CODE thi khong dau duoc (cmd.exe/ANSI), nhung chu HIEN RA MAN HINH thi BAT BUOC co dau.",
-    "note": "Panel 3.93.1: VÁ LỖI «Ghép in» và Album. Trước đây nếu đang mở một ảnh khác mà bấm «Ghép in» hoặc dàn Album thì Photoshop có thể vẽ nhầm lên ảnh đang mở rồi đóng ảnh đó, mất phần chưa lưu. Giờ máy luôn làm trên tờ mới riêng, không đụng ảnh các bạn đang mở.",
+    "note": "Panel 3.93.2: VÁ LỖI ĐÓNG MẤT ẢNH ĐANG MỞ. Trước đây nếu chọn đúng tấm đang mở trong Photoshop để làm ảnh mẫu, ảnh gửi kèm, hoặc chạy cả thư mục có tấm đang mở, Marie đọc xong sẽ đóng luôn tấm đó, mất phần chưa lưu. Giờ tấm nào đang mở thì Marie làm trên bản sao, ảnh các bạn đang mở giữ nguyên.",
     "_LUUY_THUTU": "⚠️ manifest.json PHAI dung CUOI danh sach. No chua SO PHIEN BAN — chep no truoc la dong dau 'da len ban moi' TRUOC khi code kip chep xong; chep de hong giua chung thi lan sau hasNew=false, nhan vien KHONG bam lai de tu sua duoc, phai cai lai .ccx. De cuoi thi hong giua chung = so phien ban van la so CU = den bao con sang = bam lai duoc.",
     "files": [
       "va-nen.js",
@@ -38,14 +38,14 @@
       "don-rac.js": "ef94a2c99bd10d22a4ebd18134cf4d1556a78da4",
       "index.html": "d5810e17c1d4759f1c20949608c46eb03d3f36bb",
       "dem-dung.js": "56c968cbec1b19d658c5198958762228408ad3c0",
-      "main.js": "baf0dc5fc107f3868b68d71ca4be1f8b97947f6b",
+      "main.js": "fe54b4666abeffc48d434e33dd64d65b99ac372a",
       "album.js": "e5e45dec2d4d6928f750b03a6f82bacc7f4bd634",
-      "retouch.js": "0b7b5b72df699ea47a2d53f966b5f32ca1803d7a",
-      "ui.js": "21772625ef64e941a31a24bcdb003eb38c4c5b35",
-      "lab.js": "0d483ce2adb1a49960f83edb5fa3b73e35cc71e3",
+      "retouch.js": "7293120d89cb15d8d41b88fda1bf8b13269f56e0",
+      "ui.js": "e239d4c1fa452f84fb237fa123520e7e7f4b3393",
+      "lab.js": "403720e8bdce604b657a16376bb1e241bd583ac4",
       "mau-nut.json": "6bea704ac7ce2e47fed58c188a7ca0733a56a7a3",
       "chep-mau.json": "83351eeecc4c57913effc5da1a0d2578954a5e5c",
-      "manifest.json": "2ebfbbd7016c067c91845eb5b359d1eb48858940"
+      "manifest.json": "5f746d70ac93f8e1492c5d850f7b7dc0617d37b3"
     }
   },
   "bridgeBase": "marie-bridge/",
